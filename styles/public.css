@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #fff; color: #252525; margin: 0; }
+.top-header { background: #741632; color: white; padding: 9px 6%; text-align: right; font-size: 13px; }
+.top-header a { color: white; text-decoration: none; margin-left: 22px; }
+.navbar { padding: 17px 6%; background: white; box-shadow: 0 3px 15px rgba(0,0,0,0.06); }
+.navbar-brand { font-size: 27px; font-weight: 800; color: #8c1739 !important; letter-spacing: 1px; text-decoration: none; }
+.nav-link { color: #333 !important; font-weight: 600; font-size: 14px; margin: 0 9px; }
+.nav-link:hover { color: #8c1739 !important; }
+.login-btn { background: #8c1739; color: white !important; padding: 11px 24px; border-radius: 5px; text-decoration: none; font-weight: 600; display: inline-block; }
+.page-hero { background: linear-gradient(90deg, rgba(39,0,17,.88), rgba(70,0,30,.48)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1600') center/cover no-repeat; color: white; padding: 70px 8%; }
+.page-hero h1 { font-size: 46px; font-weight: 800; margin: 0 0 12px; }
+.page-hero p { color: #f2e9ed; font-size: 17px; max-width: 680px; }
+.section { padding: 70px 7%; }
+.section h2 { font-weight: 800; color: #29202a; }
+.section p, .section li { color: #555; line-height: 1.7; }
+.card-box { background: #fff; border-radius: 12px; box-shadow: 0 4px 22px rgba(0,0,0,.08); padding: 28px; }
+.field { margin-bottom: 14px; }
+.field label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 6px; }
+.field input, .field select { width: 100%; max-width: 420px; padding: 12px 14px; border: 1px solid #e2e6ef; border-radius: 8px; }
+.btn-public { background: #8c1739; color: white; border: none; border-radius: 5px; padding: 12px 22px; font-weight: 700; text-decoration: none; display: inline-block; }
+.msg-ok { color: #139c7b; font-weight: 700; display: block; margin-top: 12px; }
+.msg-err { color: #c0392b; font-weight: 700; display: block; margin-top: 12px; }
+footer { background: #24141c; color: white; padding: 50px 7% 20px; }
+footer h5 { font-weight: 700; margin-bottom: 18px; }
+footer a { display: block; color: #c9bbc1; text-decoration: none; margin-bottom: 10px; font-size: 14px; }
+.footer-bottom { border-top: 1px solid #51414a; margin-top: 30px; padding-top: 16px; text-align: center; color: #c9bbc1; font-size: 13px; }
+@media (max-width: 768px) { .page-hero h1 { font-size: 32px; } .section { padding: 40px 6%; } }

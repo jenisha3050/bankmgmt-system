@@ -1,0 +1,39 @@
+using System;
+using System.Web.UI.WebControls;
+
+namespace bankmgmt
+{
+    public partial class CustomerWithdraw : CustomerPage
+    {
+        protected DropDownList ddlAccount;
+        protected TextBox txtAmount;
+        protected Label lblMessage;
+
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (!IsPostBack)
+            {
+                PageUi.BindAccounts(ddlAccount, BankData.Accounts(CustomerId));
+            }
+        }
+
+        protected void btnSave_Click(object sender, EventArgs e)
+        {
+            int accno;
+            int amount;
+            if (!PageUi.TryId(ddlAccount, out accno) || !PageUi.TryAmount(txtAmount.Text, out amount))
+            {
+                PageUi.Show(lblMessage, BankResult.Fail("Select an account and enter a whole amount."));
+                return;
+            }
+
+            BankResult result = BankData.Withdraw(accno, amount, CustomerId);
+            PageUi.Show(lblMessage, result);
+            if (result.Ok)
+            {
+                txtAmount.Text = string.Empty;
+                PageUi.BindAccounts(ddlAccount, BankData.Accounts(CustomerId));
+            }
+        }
+    }
+}
